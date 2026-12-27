@@ -4,7 +4,7 @@ Svensk reseguide till Thailand som webbapp: 39 resmål, klickbar karta, sökning
 
 ## Köra appen
 
-Ingen installation eller byggprocess behövs. Öppna `index.html` i en webbläsare, eller slå på GitHub Pages under **Settings > Pages** (gren `main`, mapp `/ (root)`).
+Ingen installation eller byggprocess behövs. Öppna `index.html` i en webbläsare. Appen publiceras automatiskt på https://kjs-spec.github.io/Thailandsguiden/ när grenen `main` ändras.
 
 ## Filer
 
